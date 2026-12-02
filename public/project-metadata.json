@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-11-27T22:18:02.150Z",
+  "updatedAt": "2026-12-02T04:55:56.782Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -221,7 +221,7 @@
     },
     "taskbar-zones": {
       "created": "2026-11-03T08:23:32Z",
-      "updated": "2026-11-26T20:40:46Z",
+      "updated": "2026-12-01T21:35:14Z",
       "description": "↔️ Organize Windows 11 taskbar apps into fixed left and right zones. Drag icons between sides and keep their positions when apps open or close.",
       "archived": false,
       "release": "v1.0.3",
