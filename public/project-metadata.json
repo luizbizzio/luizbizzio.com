@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-02T04:55:56.782Z",
+  "updatedAt": "2026-12-04T08:22:08.535Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -140,7 +140,7 @@
     },
     "recycle-bin-file-preview": {
       "created": "2026-10-30T03:42:11Z",
-      "updated": "2026-11-25T04:29:29Z",
+      "updated": "2026-12-04T04:18:17Z",
       "description": "🗑️ Enable native file previews in the Windows Recycle Bin without restoring files.",
       "archived": false,
       "release": "v1.0.1",
@@ -212,20 +212,20 @@
     },
     "task-manager-pause-button": {
       "created": "2026-11-09T19:37:59Z",
-      "updated": "2026-11-25T04:29:40Z",
+      "updated": "2026-12-04T05:43:35Z",
       "description": "⏸️ Adds a native Pause/Resume button to Windows 11 Task Manager, allowing you to pause process list updates with one click.",
       "archived": false,
-      "release": "v1.1.1",
-      "releasePublishedAt": "2026-11-25T02:15:53Z",
+      "release": "v1.1.2",
+      "releasePublishedAt": "2026-12-04T05:43:35Z",
       "releaseChecked": true
     },
     "taskbar-zones": {
       "created": "2026-11-03T08:23:32Z",
-      "updated": "2026-12-01T21:35:14Z",
+      "updated": "2026-12-04T04:10:46Z",
       "description": "↔️ Organize Windows 11 taskbar apps into fixed left and right zones. Drag icons between sides and keep their positions when apps open or close.",
       "archived": false,
-      "release": "v1.0.3",
-      "releasePublishedAt": "2026-11-26T20:40:47Z",
+      "release": "v1.0.4",
+      "releasePublishedAt": "2026-12-04T04:10:46Z",
       "releaseChecked": true
     },
     "tuya-smart-plug-exporter": {
@@ -239,7 +239,7 @@
     },
     "uninstall-here": {
       "created": "2026-11-23T13:38:55Z",
-      "updated": "2026-11-27T18:41:19Z",
+      "updated": "2026-12-04T04:12:53Z",
       "description": "⏏️ Open desktop app uninstallers directly from the Windows 11 Start menu, without opening Settings or Control Panel.",
       "archived": false,
       "release": "v1.1.0",
