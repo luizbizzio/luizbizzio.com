@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-06T09:25:44.551Z",
+  "updatedAt": "2026-12-06T14:42:06.010Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -92,6 +92,12 @@
       "release": "v0.6",
       "releasePublishedAt": "2026-03-21T00:04:42Z",
       "releaseChecked": true
+    },
+    "lh2": {
+      "created": "2026-11-30T20:19:10Z",
+      "updated": "2026-12-02T18:42:51Z",
+      "description": "",
+      "archived": false
     },
     "local-https": {
       "created": "2025-01-04T14:05:20Z",
@@ -248,7 +254,7 @@
     },
     "urlforge": {
       "created": "2026-09-19T02:46:14Z",
-      "updated": "2026-12-06T00:21:13Z",
+      "updated": "2026-12-06T14:16:43Z",
       "description": "🔗 A privacy-focused URL shortener that compresses and restores links locally in your browser without relying on external services or databases.",
       "archived": false,
       "release": "v1.0.0",
@@ -290,6 +296,12 @@
       "release": "v1.0.0",
       "releasePublishedAt": "2026-03-21T00:01:33Z",
       "releaseChecked": true
+    },
+    "worldshift": {
+      "created": "2026-12-03T04:10:40Z",
+      "updated": "2026-12-03T04:15:33Z",
+      "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
+      "archived": false
     }
   }
 }

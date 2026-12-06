@@ -12,6 +12,7 @@
       "grafana-all-in-one": "https://gitlab.com/luizbizzio/grafana-all-in-one",
       "grafana-wallpaper": "https://gitlab.com/luizbizzio/grafana-wallpaper",
       "knight-adventures": "https://gitlab.com/luizbizzio/knight-adventures",
+      "lh2": "https://gitlab.com/luizbizzio/lh2",
       "local-https": "https://gitlab.com/luizbizzio/local-https",
       "luizbizzio.com": "https://gitlab.com/luizbizzio/luizbizzio.com",
       "lune-bot": "https://gitlab.com/luizbizzio/lune-bot",
@@ -35,7 +36,8 @@
       "windhawk-badges": "https://gitlab.com/luizbizzio/windhawk-badges",
       "windhawk-inspector": "https://gitlab.com/luizbizzio/windhawk-inspector",
       "windhawk-mods": "https://gitlab.com/luizbizzio/windhawk-mods",
-      "windows-auto-hotspot": "https://gitlab.com/luizbizzio/windows-auto-hotspot"
+      "windows-auto-hotspot": "https://gitlab.com/luizbizzio/windows-auto-hotspot",
+      "worldshift": "https://gitlab.com/luizbizzio/worldshift"
     },
     "codeberg": {
       "archive-preview": "https://codeberg.org/luizbizzio/archive-preview",
@@ -48,6 +50,7 @@
       "grafana-all-in-one": "https://codeberg.org/luizbizzio/grafana-all-in-one",
       "grafana-wallpaper": "https://codeberg.org/luizbizzio/grafana-wallpaper",
       "knight-adventures": "https://codeberg.org/luizbizzio/knight-adventures",
+      "lh2": "https://codeberg.org/luizbizzio/lh2",
       "local-https": "https://codeberg.org/luizbizzio/local-https",
       "luizbizzio.com": "https://codeberg.org/luizbizzio/luizbizzio.com",
       "lune-bot": "https://codeberg.org/luizbizzio/lune-bot",
@@ -71,7 +74,8 @@
       "windhawk-badges": "https://codeberg.org/luizbizzio/windhawk-badges",
       "windhawk-inspector": "https://codeberg.org/luizbizzio/windhawk-inspector",
       "windhawk-mods": "https://codeberg.org/luizbizzio/windhawk-mods",
-      "windows-auto-hotspot": "https://codeberg.org/luizbizzio/windows-auto-hotspot"
+      "windows-auto-hotspot": "https://codeberg.org/luizbizzio/windows-auto-hotspot",
+      "worldshift": "https://codeberg.org/luizbizzio/worldshift"
     }
   }
 }
