@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-06T21:27:51.156Z",
+  "updatedAt": "2026-12-07T10:28:39.713Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -167,7 +167,7 @@
     },
     "scandeck": {
       "created": "2026-11-11T20:59:33Z",
-      "updated": "2026-11-26T22:59:28Z",
+      "updated": "2026-12-07T05:04:54Z",
       "description": "🎮 Scan, create, and play mini-games stored directly inside QR codes and barcodes, without external links.",
       "archived": false,
       "release": "v1.0.0",
