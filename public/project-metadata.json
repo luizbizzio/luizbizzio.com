@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-07T10:28:39.713Z",
+  "updatedAt": "2026-12-12T10:16:31.613Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -230,11 +230,11 @@
     },
     "taskbar-zones": {
       "created": "2026-11-03T08:23:32Z",
-      "updated": "2026-12-04T04:10:46Z",
+      "updated": "2026-12-12T04:35:36Z",
       "description": "↔️ Organize Windows 11 taskbar apps into fixed left and right zones. Drag icons between sides and keep their positions when apps open or close.",
       "archived": false,
-      "release": "v1.0.4",
-      "releasePublishedAt": "2026-12-04T04:10:46Z",
+      "release": "v1.0.5",
+      "releasePublishedAt": "2026-12-12T04:35:36Z",
       "releaseChecked": true
     },
     "tuya-smart-plug-exporter": {
