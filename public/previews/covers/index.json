@@ -12,6 +12,7 @@
     "grafana-all-in-one": "./previews/covers/grafana-all-in-one.png",
     "grafana-wallpaper": "./previews/covers/grafana-wallpaper.png",
     "knight-adventures": "./previews/covers/knight-adventures.jpg",
+    "lh2": "./previews/covers/lh2.png",
     "local-https": "./previews/covers/local-https.jpg",
     "lune-bot": "./previews/covers/lune-bot.jpg",
     "mypixel": "./previews/covers/mypixel.jpg",
@@ -33,6 +34,7 @@
     "voicebuffer": "./previews/covers/voicebuffer.png",
     "windhawk-badges": "./previews/covers/windhawk-badges.png",
     "windhawk-inspector": "./previews/covers/windhawk-inspector.png",
-    "windows-auto-hotspot": "./previews/covers/windows-auto-hotspot.png"
+    "windows-auto-hotspot": "./previews/covers/windows-auto-hotspot.png",
+    "worldshift": "./previews/covers/worldshift.png"
   }
 }
