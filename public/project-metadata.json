@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-17T18:36:54.760Z",
+  "updatedAt": "2026-12-19T06:53:41.834Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -14,7 +14,7 @@
     },
     "BannerlordFG": {
       "created": "2026-09-27T19:08:07Z",
-      "updated": "2026-12-17T13:21:56Z",
+      "updated": "2026-12-19T06:14:50Z",
       "description": "⚙️ Frame Generation and FSR 3.1 upscaling for Mount & Blade II: Bannerlord, integrated into the native Performance menu using OptiScaler and Intel XeFG.",
       "archived": false,
       "release": "v1.1.4",
