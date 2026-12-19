@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-19T17:51:13.636Z",
+  "updatedAt": "2026-12-19T22:29:40.109Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -14,7 +14,7 @@
     },
     "BannerlordFG": {
       "created": "2026-09-27T19:08:07Z",
-      "updated": "2026-12-19T17:37:49Z",
+      "updated": "2026-12-19T17:59:48Z",
       "description": "⚙️ Frame Generation and FSR 3.1 upscaling for Mount & Blade II: Bannerlord, integrated into the native Performance menu using OptiScaler and Intel XeFG.",
       "archived": false,
       "release": "v1.2.0",
@@ -167,7 +167,7 @@
     },
     "scandeck": {
       "created": "2026-11-11T20:59:33Z",
-      "updated": "2026-12-07T05:04:54Z",
+      "updated": "2026-12-19T18:32:32Z",
       "description": "🎮 Scan, create, and play mini-games stored directly inside QR codes and barcodes, without external links.",
       "archived": false,
       "release": "v1.0.0",
@@ -302,7 +302,7 @@
     },
     "worldshift": {
       "created": "2026-12-12T20:39:36Z",
-      "updated": "2026-12-19T08:22:48Z",
+      "updated": "2026-12-19T19:41:14Z",
       "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
       "archived": false,
       "release": "v1.0.0",
