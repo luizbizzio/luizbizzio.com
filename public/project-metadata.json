@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-19T06:53:41.834Z",
+  "updatedAt": "2026-12-19T13:31:32.229Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -14,11 +14,11 @@
     },
     "BannerlordFG": {
       "created": "2026-09-27T19:08:07Z",
-      "updated": "2026-12-19T06:14:50Z",
+      "updated": "2026-12-19T11:03:31Z",
       "description": "⚙️ Frame Generation and FSR 3.1 upscaling for Mount & Blade II: Bannerlord, integrated into the native Performance menu using OptiScaler and Intel XeFG.",
       "archived": false,
       "release": "v1.1.4",
-      "releasePublishedAt": "2026-12-17T13:21:56Z",
+      "releasePublishedAt": "2026-12-19T11:07:42Z",
       "releaseChecked": true
     },
     "capybara": {
@@ -302,7 +302,7 @@
     },
     "worldshift": {
       "created": "2026-12-12T20:39:36Z",
-      "updated": "2026-12-13T04:05:36Z",
+      "updated": "2026-12-19T08:22:48Z",
       "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
       "archived": false,
       "release": "v1.0.0",
