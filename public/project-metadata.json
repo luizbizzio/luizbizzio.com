@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-20T13:43:31.215Z",
+  "updatedAt": "2026-12-20T22:44:30.124Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -311,11 +311,11 @@
     },
     "winsteady": {
       "created": "2026-12-16T10:18:15Z",
-      "updated": "2026-12-19T21:05:44Z",
+      "updated": "2026-12-20T20:28:40Z",
       "description": "🐢 Keep Windows healthy, stable and reliable on its own. Runs SFC, DISM, CHKDSK, TRIM, Defender scans and restore points on a schedule.",
       "archived": false,
-      "release": "v1.0.1",
-      "releasePublishedAt": "2026-12-19T20:53:22Z",
+      "release": "v1.0.2",
+      "releasePublishedAt": "2026-12-20T20:37:04Z",
       "releaseChecked": true
     },
     "worldshift": {
