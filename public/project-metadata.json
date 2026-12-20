@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-20T11:10:36.053Z",
+  "updatedAt": "2026-12-20T13:43:31.215Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -52,7 +52,10 @@
       "created": "2026-12-17T11:37:48Z",
       "updated": "2026-12-19T18:48:32Z",
       "description": "🌙 Turn off the Meta Quest 3 display while the audio keeps playing. Set up entirely on the headset.",
-      "archived": false
+      "archived": false,
+      "release": "v1.0.0",
+      "releasePublishedAt": "2026-12-17T11:51:57Z",
+      "releaseChecked": true
     },
     "emojis": {
       "created": "2023-05-29T00:26:15Z",
@@ -301,13 +304,19 @@
       "created": "2026-12-19T01:40:51Z",
       "updated": "2026-12-19T01:41:26Z",
       "description": "The Microsoft community Windows Package Manager manifest repository",
-      "archived": false
+      "archived": false,
+      "release": "",
+      "releasePublishedAt": "",
+      "releaseChecked": true
     },
     "winsteady": {
       "created": "2026-12-16T10:18:15Z",
       "updated": "2026-12-19T21:05:44Z",
       "description": "🐢 Keep Windows healthy, stable and reliable on its own. Runs SFC, DISM, CHKDSK, TRIM, Defender scans and restore points on a schedule.",
-      "archived": false
+      "archived": false,
+      "release": "v1.0.1",
+      "releasePublishedAt": "2026-12-19T20:53:22Z",
+      "releaseChecked": true
     },
     "worldshift": {
       "created": "2026-12-12T20:39:36Z",
