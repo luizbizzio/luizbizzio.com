@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-21T21:49:18.789Z",
+  "updatedAt": "2026-12-22T07:54:57.565Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -68,7 +68,7 @@
     },
     "git-history-reset": {
       "created": "2026-03-01T00:04:07Z",
-      "updated": "2026-11-25T04:29:17Z",
+      "updated": "2026-12-21T21:50:35Z",
       "description": "🔁 Reset Git repository history into a single fresh commit with backup, GitHub repo selection, and Windows/Linux CLI support.",
       "archived": false,
       "release": "v1.1.0",
@@ -176,11 +176,11 @@
     },
     "silent-chipolo": {
       "created": "2026-10-21T01:11:00Z",
-      "updated": "2026-11-25T04:29:32Z",
+      "updated": "2026-12-22T05:11:47Z",
       "description": "🔇 A step-by-step photo guide to removing the Chipolo LOOP speaker, with disassembly, reassembly, and safety notes.",
       "archived": false,
-      "release": "",
-      "releasePublishedAt": "",
+      "release": "v1.0.0",
+      "releasePublishedAt": "2026-12-22T05:11:48Z",
       "releaseChecked": true
     },
     "siteguard": {
@@ -320,11 +320,11 @@
     },
     "worldshift": {
       "created": "2026-12-12T20:39:36Z",
-      "updated": "2026-12-21T16:49:24Z",
+      "updated": "2026-12-22T02:53:29Z",
       "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
       "archived": false,
-      "release": "v1.1.0",
-      "releasePublishedAt": "2026-12-21T16:49:27Z",
+      "release": "v1.1.1",
+      "releasePublishedAt": "2026-12-22T02:53:31Z",
       "releaseChecked": true
     }
   }
