@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-23T19:41:18.403Z",
+  "updatedAt": "2026-12-24T07:49:35.137Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -113,9 +113,9 @@
     },
     "lune-bot": {
       "created": "2023-05-31T12:18:54Z",
-      "updated": "2026-11-08T19:48:55Z",
+      "updated": "2026-12-24T01:56:08Z",
       "description": "🤖 WhatsApp bot built with JavaScript using the OpenWA library. It provides a variety of features, including entertainment, administration tools, news updates, games, and utility functions, offering a fun and functional bot experience.",
-      "archived": true,
+      "archived": false,
       "release": "v2023-final",
       "releasePublishedAt": "2026-06-26T11:31:28Z",
       "releaseChecked": true
