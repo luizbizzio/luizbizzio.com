@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-27T12:07:42.671Z",
+  "updatedAt": "2026-12-27T18:34:17.345Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -34,7 +34,10 @@
       "created": "2026-11-12T03:59:57Z",
       "updated": "2026-12-25T18:57:29Z",
       "description": "🏭 An interactive Three.js robot factory built for livestreams and playable in your browser. Followers become boxes, and gifts trigger robot dance shows.",
-      "archived": false
+      "archived": false,
+      "release": "v1.0.0",
+      "releasePublishedAt": "2026-12-22T05:36:04Z",
+      "releaseChecked": true
     },
     "codepuff": {
       "created": "2026-11-23T17:42:27Z",
@@ -49,7 +52,10 @@
       "created": "2026-12-23T06:41:02Z",
       "updated": "2026-12-27T05:45:18Z",
       "description": "📐 Improved upper bounds for covering designs, with explicit constructions and independent verification.",
-      "archived": false
+      "archived": false,
+      "release": "v1.2.0",
+      "releasePublishedAt": "2026-12-27T05:17:40Z",
+      "releaseChecked": true
     },
     "currency-exchange-exporter": {
       "created": "2024-08-10T02:53:36Z",
@@ -91,7 +97,10 @@
       "created": "2026-12-23T19:42:30Z",
       "updated": "2026-12-23T20:23:13Z",
       "description": "🔎 Audit all your GitHub repos at once: description, topics, README, license, community files, features, releases, CodeQL, Dependabot, secret scanning, branch protection and open alerts, with links to fix them.",
-      "archived": false
+      "archived": false,
+      "release": "v1.0.0",
+      "releasePublishedAt": "2026-12-23T20:23:13Z",
+      "releaseChecked": true
     },
     "grafana-all-in-one": {
       "created": "2023-05-30T02:00:29Z",
@@ -142,7 +151,10 @@
       "created": "2026-12-26T03:48:51Z",
       "updated": "2026-12-26T22:00:51Z",
       "description": "⌚ The Pokétch from Pokémon Platinum as a watch face for the Xiaomi Smart Band 9 Pro and 10 Pro. All 25 apps, with a simulator in the browser.",
-      "archived": false
+      "archived": false,
+      "release": "v1.0.0",
+      "releasePublishedAt": "2026-12-26T22:00:51Z",
+      "releaseChecked": true
     },
     "mypixel": {
       "created": "2025-05-14T01:21:13Z",
@@ -265,7 +277,10 @@
       "created": "2026-11-07T18:36:48Z",
       "updated": "2026-12-21T16:30:04Z",
       "description": "🕶️ A digital showcase of The Sottile, an eyewear brand featuring its visual identity, product design and e-commerce experience.",
-      "archived": false
+      "archived": false,
+      "release": "v1.0.0",
+      "releasePublishedAt": "2026-12-21T16:30:04Z",
+      "releaseChecked": true
     },
     "tuya-smart-plug-exporter": {
       "created": "2024-08-09T19:48:26Z",
