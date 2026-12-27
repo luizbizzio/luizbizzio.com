@@ -7,12 +7,12 @@
     "capybara": "./previews/covers/capybara.jpg",
     "codepuff": "./previews/covers/codepuff.png",
     "currency-exchange-exporter": "./previews/covers/currency-exchange-exporter.png",
+    "dark-quest": "./previews/covers/dark-quest.png",
     "emojis": "./previews/covers/emojis.jpg",
     "git-history-reset": "./previews/covers/git-history-reset.jpg",
     "grafana-all-in-one": "./previews/covers/grafana-all-in-one.png",
     "grafana-wallpaper": "./previews/covers/grafana-wallpaper.png",
     "knight-adventures": "./previews/covers/knight-adventures.jpg",
-    "lh2": "./previews/covers/lh2.png",
     "local-https": "./previews/covers/local-https.jpg",
     "lune-bot": "./previews/covers/lune-bot.jpg",
     "mypixel": "./previews/covers/mypixel.jpg",
@@ -35,6 +35,8 @@
     "windhawk-badges": "./previews/covers/windhawk-badges.png",
     "windhawk-inspector": "./previews/covers/windhawk-inspector.png",
     "windows-auto-hotspot": "./previews/covers/windows-auto-hotspot.png",
+    "winget-pkgs": "./previews/covers/winget-pkgs.jpg",
+    "winsteady": "./previews/covers/winsteady.png",
     "worldshift": "./previews/covers/worldshift.png"
   }
 }
