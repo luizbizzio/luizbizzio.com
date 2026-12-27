@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-26T18:18:29.495Z",
+  "updatedAt": "2026-12-27T12:07:42.671Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -30,6 +30,12 @@
       "releasePublishedAt": "2026-11-13T18:49:15Z",
       "releaseChecked": true
     },
+    "chronobot": {
+      "created": "2026-11-12T03:59:57Z",
+      "updated": "2026-12-25T18:57:29Z",
+      "description": "🏭 An interactive Three.js robot factory built for livestreams and playable in your browser. Followers become boxes, and gifts trigger robot dance shows.",
+      "archived": false
+    },
     "codepuff": {
       "created": "2026-11-23T17:42:27Z",
       "updated": "2026-11-25T18:36:08Z",
@@ -38,6 +44,12 @@
       "release": "v1.1.0",
       "releasePublishedAt": "2026-11-25T18:36:09Z",
       "releaseChecked": true
+    },
+    "covering-designs": {
+      "created": "2026-12-23T06:41:02Z",
+      "updated": "2026-12-27T05:45:18Z",
+      "description": "📐 Improved upper bounds for covering designs, with explicit constructions and independent verification.",
+      "archived": false
     },
     "currency-exchange-exporter": {
       "created": "2024-08-10T02:53:36Z",
@@ -74,6 +86,12 @@
       "release": "v1.1.0",
       "releasePublishedAt": "2026-11-05T07:56:44Z",
       "releaseChecked": true
+    },
+    "github-repo-audit": {
+      "created": "2026-12-23T19:42:30Z",
+      "updated": "2026-12-23T20:23:13Z",
+      "description": "🔎 Audit all your GitHub repos at once: description, topics, README, license, community files, features, releases, CodeQL, Dependabot, secret scanning, branch protection and open alerts, with links to fix them.",
+      "archived": false
     },
     "grafana-all-in-one": {
       "created": "2023-05-30T02:00:29Z",
@@ -119,6 +137,12 @@
       "release": "v2023-final",
       "releasePublishedAt": "2026-06-26T11:31:28Z",
       "releaseChecked": true
+    },
+    "miketch": {
+      "created": "2026-12-26T03:48:51Z",
+      "updated": "2026-12-26T22:00:51Z",
+      "description": "⌚ The Pokétch from Pokémon Platinum as a watch face for the Xiaomi Smart Band 9 Pro and 10 Pro. All 25 apps, with a simulator in the browser.",
+      "archived": false
     },
     "mypixel": {
       "created": "2025-05-14T01:21:13Z",
@@ -236,6 +260,12 @@
       "release": "v1.0.6",
       "releasePublishedAt": "2026-12-22T23:50:32Z",
       "releaseChecked": true
+    },
+    "thesottile": {
+      "created": "2026-11-07T18:36:48Z",
+      "updated": "2026-12-21T16:30:04Z",
+      "description": "🕶️ A digital showcase of The Sottile, an eyewear brand featuring its visual identity, product design and e-commerce experience.",
+      "archived": false
     },
     "tuya-smart-plug-exporter": {
       "created": "2024-08-09T19:48:26Z",
