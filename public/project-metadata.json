@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-28T08:47:19.622Z",
+  "updatedAt": "2026-12-28T23:29:43.816Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -149,11 +149,11 @@
     },
     "miketch": {
       "created": "2026-12-26T03:48:51Z",
-      "updated": "2026-12-26T22:00:51Z",
+      "updated": "2026-12-28T14:18:23Z",
       "description": "⌚ The Pokétch from Pokémon Platinum as a watch face for the Xiaomi Smart Band 9 Pro and 10 Pro. All 25 apps, with a simulator in the browser.",
       "archived": false,
-      "release": "v1.0.0",
-      "releasePublishedAt": "2026-12-26T22:00:51Z",
+      "release": "v1.1.0",
+      "releasePublishedAt": "2026-12-28T14:15:23Z",
       "releaseChecked": true
     },
     "mypixel": {
