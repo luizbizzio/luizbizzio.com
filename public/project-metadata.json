@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-27T18:34:17.345Z",
+  "updatedAt": "2026-12-28T08:47:19.622Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -50,11 +50,11 @@
     },
     "covering-designs": {
       "created": "2026-12-23T06:41:02Z",
-      "updated": "2026-12-27T05:45:18Z",
+      "updated": "2026-12-28T06:59:45Z",
       "description": "📐 Improved upper bounds for covering designs, with explicit constructions and independent verification.",
       "archived": false,
-      "release": "v1.2.0",
-      "releasePublishedAt": "2026-12-27T05:17:40Z",
+      "release": "v1.3.0",
+      "releasePublishedAt": "2026-12-28T06:56:56Z",
       "releaseChecked": true
     },
     "currency-exchange-exporter": {
