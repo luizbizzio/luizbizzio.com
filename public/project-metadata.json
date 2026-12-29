@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-28T23:29:43.816Z",
+  "updatedAt": "2026-12-29T08:48:00.375Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -302,11 +302,11 @@
     },
     "urlforge": {
       "created": "2026-09-19T02:46:14Z",
-      "updated": "2026-12-26T01:28:52Z",
+      "updated": "2026-12-29T04:01:54Z",
       "description": "🔗 A privacy-focused URL shortener that compresses and restores links locally in your browser without relying on external services or databases.",
       "archived": false,
-      "release": "v1.2.0",
-      "releasePublishedAt": "2026-12-13T13:51:55Z",
+      "release": "v1.3.0",
+      "releasePublishedAt": "2026-12-29T03:49:50Z",
       "releaseChecked": true
     },
     "voicebuffer": {
