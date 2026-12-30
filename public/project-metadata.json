@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-29T08:48:00.375Z",
+  "updatedAt": "2026-12-30T08:30:52.630Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -50,7 +50,7 @@
     },
     "covering-designs": {
       "created": "2026-12-23T06:41:02Z",
-      "updated": "2026-12-28T06:59:45Z",
+      "updated": "2026-12-30T03:40:47Z",
       "description": "📐 Improved upper bounds for covering designs, with explicit constructions and independent verification.",
       "archived": false,
       "release": "v1.3.0",
