@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-30T08:30:52.630Z",
+  "updatedAt": "2026-12-31T08:32:15.144Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -365,7 +365,7 @@
     },
     "worldshift": {
       "created": "2026-12-12T20:39:36Z",
-      "updated": "2026-12-26T08:33:07Z",
+      "updated": "2026-12-31T03:38:09Z",
       "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
       "archived": false,
       "release": "v1.3.0",
