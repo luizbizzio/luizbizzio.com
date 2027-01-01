@@ -1,0 +1,19 @@
+name: Problem with the site
+description: A page, a link or a button does not work.
+labels:
+  - bug
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page and browser
+      placeholder: https://luizbizzio.com, Chrome 143
+    validations:
+      required: true
