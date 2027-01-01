@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2026-12-31T08:32:15.144Z",
+  "updatedAt": "2027-01-01T08:52:30.687Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -140,9 +140,9 @@
     },
     "lune-bot": {
       "created": "2023-05-31T12:18:54Z",
-      "updated": "2026-12-24T01:56:08Z",
+      "updated": "2026-12-31T23:33:52Z",
       "description": "🤖 WhatsApp bot built with JavaScript using the OpenWA library. It provides a variety of features, including entertainment, administration tools, news updates, games, and utility functions, offering a fun and functional bot experience.",
-      "archived": false,
+      "archived": true,
       "release": "v2023-final",
       "releasePublishedAt": "2026-06-26T11:31:28Z",
       "releaseChecked": true
@@ -347,7 +347,7 @@
     },
     "winget-pkgs": {
       "created": "2026-12-19T01:40:51Z",
-      "updated": "2026-12-19T01:41:26Z",
+      "updated": "2027-01-01T04:07:47Z",
       "description": "The Microsoft community Windows Package Manager manifest repository",
       "archived": false,
       "release": "",
@@ -356,16 +356,16 @@
     },
     "winsteady": {
       "created": "2026-12-16T10:18:15Z",
-      "updated": "2026-12-20T20:28:40Z",
+      "updated": "2027-01-01T04:50:51Z",
       "description": "🐢 Keep Windows healthy, stable and reliable on its own. Runs SFC, DISM, CHKDSK, TRIM, Defender scans and restore points on a schedule.",
       "archived": false,
-      "release": "v1.0.2",
-      "releasePublishedAt": "2026-12-20T20:37:04Z",
+      "release": "v1.0.3",
+      "releasePublishedAt": "2027-01-01T05:00:03Z",
       "releaseChecked": true
     },
     "worldshift": {
       "created": "2026-12-12T20:39:36Z",
-      "updated": "2026-12-31T03:38:09Z",
+      "updated": "2027-01-01T08:50:43Z",
       "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
       "archived": false,
       "release": "v1.3.0",
