@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2027-01-02T15:21:46.869Z",
+  "updatedAt": "2027-01-02T15:36:05.744Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -234,13 +234,14 @@
     },
     "luizbizzio.com": {
       "created": "2026-11-13T21:42:04Z",
-      "updated": "2027-01-02T15:20:19Z",
+      "updated": "2027-01-02T15:33:16Z",
       "description": "🗂️ A visual index of my websites and open-source projects.",
       "archived": false,
-      "release": "v1.1.0",
-      "releasePublishedAt": "2026-11-26T03:06:35Z",
+      "release": "v1.2.0",
+      "releasePublishedAt": "2027-01-02T15:35:51Z",
       "releaseChecked": true,
       "releases": {
+        "v1.2.0": "2027-01-02T15:35:51Z",
         "v1.1.0": "2026-11-26T03:06:35Z",
         "v1.0.0": "2026-11-15T06:23:50Z"
       }
