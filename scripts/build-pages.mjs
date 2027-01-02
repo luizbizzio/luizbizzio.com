@@ -44,7 +44,7 @@ function translate(html, text, code) {
     return original.replace(key, () => text[key]);
   };
   // Texts and the attributes that people read or hear. Scripts and styles stay as they are.
-  return html.split(/(<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>)/).map((part, i) => i % 2 ? part : part
+  return html.split(/(<style\b[\s\S]*?<\/style\b[^>]*>|<script\b[\s\S]*?<\/script\b[^>]*>)/i).map((part, i) => i % 2 ? part : part
     .replace(/((?:aria-label|placeholder|title|name="description" content|property="og:(?:title|description)" content)=")([^"]+)/g,
       (all, start, value) => start + word(value))
     .replace(/>([^<>]+)(?=<)/g, (all, value) => '>' + word(value))).join('');

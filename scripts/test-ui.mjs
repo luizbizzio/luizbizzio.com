@@ -49,8 +49,9 @@ async function catalog() {
     [...row.children].map(tile => tile.getAttribute('href').slice(1))));
   const half = wall.flatMap(row => row.slice(0, row.length / 2));
   const pictures = Object.keys(projects).filter(repo => previews[repo.toLowerCase()] && !/^luizbizzio(\.com)?$/i.test(repo));
-  assert.equal(new Set(half).size, pictures.length, 'Every picture is on the wall');
-  assert(!half.includes('luizbizzio') && !half.includes('luizbizzio.com'));
+  const onWall = new Set(half);
+  assert.equal(onWall.size, pictures.length, 'Every picture is on the wall');
+  assert(!['luizbizzio', 'luizbizzio.com'].some(repo => onWall.has(repo)));
   assert(await page.locator('.wall a').evaluateAll(links => links.every(link => link.tabIndex === -1)), 'The wall is not a keyboard stop');
 
   const releases = Object.entries(metadata).filter(([repo]) => projects[repo])
