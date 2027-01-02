@@ -1,7 +1,7 @@
 {
   "version": 3,
   "source": "Locally cached public GitHub repository and release metadata",
-  "updatedAt": "2027-01-01T20:59:05.140Z",
+  "updatedAt": "2027-01-02T08:24:25.287Z",
   "repos": {
     "archive-preview": {
       "created": "2026-11-01T00:48:27Z",
@@ -104,7 +104,7 @@
     },
     "grafana-all-in-one": {
       "created": "2023-05-30T02:00:29Z",
-      "updated": "2027-01-01T19:52:39Z",
+      "updated": "2027-01-02T07:26:20Z",
       "description": "📊 A comprehensive dashboard that integrates data from various sources such as Raspberry Pi, Windows systems, PiKVM, Solis inverters, Tuya smart plugs, and more. Visualize key metrics like system performance, energy consumption, currency exchange rates, and solar power generation in one place.",
       "archived": false,
       "release": "v1.0.0",
@@ -365,7 +365,7 @@
     },
     "worldshift": {
       "created": "2026-12-12T20:39:36Z",
-      "updated": "2027-01-01T19:57:15Z",
+      "updated": "2027-01-02T08:22:57Z",
       "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
       "archived": false,
       "release": "v1.3.0",
