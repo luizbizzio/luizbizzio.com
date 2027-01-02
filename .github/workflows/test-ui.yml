@@ -7,12 +7,18 @@ on:
       - main
     paths:
       - public/index.html
+      - public/404.html
+      - public/pt/**
+      - public/es/**
+      - public/languages/**
+      - scripts/build-pages.mjs
       - public/assets/**
-      - public/sites.json
+      - public/projects.json
       - public/project-metadata.json
-      - public/previews/covers/index.json
+      - public/previews/social/index.json
       - scripts/test-ui.mjs
       - scripts/audit-ux.mjs
+      - scripts/static-server.mjs
       - scripts/audit-assets.mjs
       - .github/workflows/test-ui.yml
 
@@ -40,14 +46,18 @@ jobs:
         run: |
           node --check public/assets/app.js
           node --check public/assets/explorer.js
-          node --check scripts/capture-previews.mjs
-          node --check scripts/cache-project-covers.mjs
+          node --check scripts/build-pages.mjs
+          node --check scripts/cache-social-previews.mjs
+          node --check scripts/sync-project-metadata.mjs
           node --check scripts/test-ui.mjs
           node --check scripts/audit-ux.mjs
           node --check scripts/audit-assets.mjs
 
       - name: Check for duplicate image files
         run: node scripts/audit-assets.mjs
+
+      - name: Check that the pages in every language are up to date
+        run: node scripts/build-pages.mjs --check
 
       - name: Install test browser
         run: |

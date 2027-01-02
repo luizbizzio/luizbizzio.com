@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "previews": {
+    "archive-preview": {
+      "source": "b3ab8373-7de7-4b0e-b75c-1eb53f05c0c0",
+      "tone": "#28292a"
+    },
+    "bannerlordfg": {
+      "source": "2a129d24-3f32-4e75-8c2b-201f5e6c4363",
+      "tone": "#3c342d"
+    },
+    "capybara": {
+      "source": "36eb4bd2-29e4-4aab-8211-cff4f64fb22d",
+      "tone": "#989856"
+    },
+    "chronobot": {
+      "source": "b0261475-0eef-4959-b058-4101106c9d2f",
+      "tone": "#544355"
+    },
+    "codepuff": {
+      "source": "1d72f58e-3d1c-4049-8e89-beaedb10275f",
+      "tone": "#c2c0a8"
+    },
+    "covering-designs": {
+      "source": "89bf759a-42bc-463b-a3fc-99b55e72aa23",
+      "tone": "#e0dad5"
+    },
+    "covering-papers": {
+      "source": "47105ecd-8272-44b8-90b0-9248d9b3994c",
+      "tone": "#be646f"
+    },
+    "currency-exchange-exporter": {
+      "source": "d699984b-f4b3-46ce-8f43-7df1b3f50937",
+      "tone": "#2b2a2d"
+    },
+    "dark-quest": {
+      "source": "5cc85e5f-7085-41fc-a806-111db5d77d03",
+      "tone": "#24211f"
+    },
+    "emojis": {
+      "source": "5393da94-b8b5-43d9-b50d-81972287a0ea",
+      "tone": "#4e322a"
+    },
+    "git-history-reset": {
+      "source": "53d60644-f3bc-47b9-a7de-ad2af8cb8394",
+      "tone": "#32292e"
+    },
+    "github-repo-audit": {
+      "source": "39a94d83-0d2c-49ff-a2cf-4d31629d0825",
+      "tone": "#25422f"
+    },
+    "grafana-all-in-one": {
+      "source": "9970e07d-6327-4a88-9426-7f1958aa7817",
+      "tone": "#1f2327"
+    },
+    "grafana-wallpaper": {
+      "source": "397d4b32-648e-4ba5-8097-f1a5f005c398",
+      "tone": "#1f2329"
+    },
+    "knight-adventures": {
+      "source": "f03ae27a-415d-41ea-9599-c207e072cd53",
+      "tone": "#6a4457"
+    },
+    "local-https": {
+      "source": "bcdb1299-d0ce-41c5-8a8c-81a438af3f7d",
+      "tone": "#4d4f54"
+    },
+    "luizbizzio": {
+      "source": "a63b5c9e-ddae-4000-a2e1-bad78c40a004",
+      "tone": "#121212"
+    },
+    "luizbizzio.com": {
+      "source": "3ac873ec-0de6-4fd0-b727-f740d7a2d3e6",
+      "tone": "#312f34"
+    },
+    "lune-bot": {
+      "source": "20abc8f0-bbe3-4986-a078-e6cb156eefc9",
+      "tone": "#fa9353"
+    },
+    "miketch": {
+      "source": "31dba312-30c2-4a94-a911-0dcf94aaba1c",
+      "tone": "#667593"
+    },
+    "mypixel": {
+      "source": "ad267f53-85f7-4a55-9f35-0ece7c663261",
+      "tone": "#504e54"
+    },
+    "one-click-bios": {
+      "source": "b19dfb40-eb8f-41d4-973e-cdb21a7d1f09",
+      "tone": "#2a2a25"
+    },
+    "opencovering": {
+      "source": "f8f39a94-e45a-4872-87b1-8afc5207edf9",
+      "tone": "#1f4d3f"
+    },
+    "power-alert": {
+      "source": "1b25cf8c-4e74-464f-8d63-efa2e879833b",
+      "tone": "#453b35"
+    },
+    "recycle-bin-file-preview": {
+      "source": "d26e00cf-994a-4883-bc73-920fcf7b44c7",
+      "tone": "#304f5d"
+    },
+    "refreshrate": {
+      "source": "2a47974a-f6b1-4010-a065-147d17de9153",
+      "tone": "#101817"
+    },
+    "scandeck": {
+      "source": "5aaa5afc-2237-4abc-ad45-1956a2a7222b",
+      "tone": "#445830"
+    },
+    "silent-chipolo": {
+      "source": "d2d7aa4c-5143-4999-a812-957a11c7968b",
+      "tone": "#8b4e44"
+    },
+    "siteguard": {
+      "source": "8047c8f5-45aa-4d4a-95a1-5756945084f3",
+      "tone": "#16150f"
+    },
+    "solis-inverter-exporter": {
+      "source": "1572e4f7-bbef-4d60-a76e-26d7487e7b8a",
+      "tone": "#202325"
+    },
+    "strength-four-coverings-pg4q": {
+      "source": "109393ef-8933-4537-b6de-73716afafb86",
+      "tone": "#c5c8cd"
+    },
+    "tailscale-control": {
+      "source": "90f44cfd-ddc8-43c2-a7fe-3f698d3a3a80",
+      "tone": "#cfd2d9"
+    },
+    "tailscale-mtu": {
+      "source": "2000b438-b902-41b2-8aba-71f71e00e206",
+      "tone": "#c7cfd9"
+    },
+    "task-manager-pause-button": {
+      "source": "31516878-5456-48ab-b5fd-1d7ab1400c78",
+      "tone": "#26384d"
+    },
+    "taskbar-zones": {
+      "source": "1fce3027-fc30-4dfe-bf50-d7d15b723289",
+      "tone": "#245b6d"
+    },
+    "thesottile": {
+      "source": "6a1e65c2-0285-4e4f-9297-34e68a931ef5",
+      "tone": "#ada29f"
+    },
+    "tuya-smart-plug-exporter": {
+      "source": "57e6c854-0aa9-4b79-830c-17f7504ae01d",
+      "tone": "#1d2f31"
+    },
+    "uninstall-here": {
+      "source": "f39e6fd0-7353-454f-8ba2-087f0812fee3",
+      "tone": "#2b3037"
+    },
+    "urlforge": {
+      "source": "57cc7f81-2f1a-4565-a430-d21dd5164ad1",
+      "tone": "#1c1410"
+    },
+    "voicebuffer": {
+      "source": "4c72f501-0c01-4a15-9624-a5e670ccc093",
+      "tone": "#2d2e38"
+    },
+    "windhawk-badges": {
+      "source": "1b5b7879-46e2-4a28-a7e9-6aaa784a928d",
+      "tone": "#869ca1"
+    },
+    "windhawk-inspector": {
+      "source": "ace7aae2-8152-4c8d-afb4-33a8e8942460",
+      "tone": "#302c1f"
+    },
+    "windows-auto-hotspot": {
+      "source": "00f92a7c-d850-4539-b947-25f2d1832a1f",
+      "tone": "#29475d"
+    },
+    "winsteady": {
+      "source": "07ed0334-ccd7-4dc5-b3df-11ae057b1d6f",
+      "tone": "#1f6e5f"
+    },
+    "worldshift": {
+      "source": "6ede6491-0643-4956-a537-b53e54267fd7",
+      "tone": "#362a41"
+    }
+  }
+}

@@ -5,7 +5,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const publicDir = fileURLToPath(new URL('../public/', import.meta.url));
-const roots = ['previews', 'icons', 'assets/icons'];
+const roots = ['previews'];
 const extensions = new Set(['.png', '.jpg', '.jpeg', '.webp', '.svg', '.gif', '.avif']);
 const byHash = new Map();
 let checked = 0;

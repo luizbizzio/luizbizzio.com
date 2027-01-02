@@ -1,0 +1,270 @@
+{
+  "text": {
+    "Luiz Bizzio's projects: Windows tools and Windhawk mods, browser games, homelab tools, and preprints on covering designs.": "Proyectos de Luiz Bizzio: herramientas para Windows y mods de Windhawk, juegos de navegador, herramientas para homelab y preprints sobre diseños de cobertura.",
+    "Here are some of the projects I work on in my spare time.": "Estos son algunos de los proyectos que hago en mi tiempo libre.",
+    "Skip to projects": "Ir a los proyectos",
+    "Language": "Idioma",
+    "Pause the moving pictures": "Pausar las imágenes en movimiento",
+    "Play the moving pictures": "Reanudar las imágenes en movimiento",
+    "Profiles and contact": "Perfiles y contacto",
+    "Copy email": "Copiar correo",
+    "Email copied": "Correo copiado",
+    "This page needs JavaScript to list the projects. They are all on": "Esta página necesita JavaScript para mostrar los proyectos. Todos están en",
+    "Latest releases": "Últimos lanzamientos",
+    "Newer releases": "Lanzamientos más nuevos",
+    "Older releases": "Lanzamientos más antiguos",
+    "Search": "Buscar",
+    "Search projects": "Buscar proyectos",
+    "Ctrl K, open command search": "Ctrl K, abrir la búsqueda rápida",
+    "Command search": "Búsqueda rápida",
+    "Filter projects": "Filtrar proyectos",
+    "Sort order": "Orden",
+    "Latest release": "Último lanzamiento",
+    "Newest first": "Más recientes",
+    "A to Z": "De la A a la Z",
+    "Projects": "Proyectos",
+    "Show all projects": "Mostrar todos los proyectos",
+    "All": "Todos",
+    "Games": "Juegos",
+    "Devices": "Dispositivos",
+    "Developer": "Programación",
+    "Mathematics": "Matemáticas",
+    "Other": "Otros",
+    "Visit site ↗": "Ver sitio ↗",
+    "Visit site: %s": "Ver sitio: %s",
+    "Chrome extension": "Extensión para Chrome",
+    "Firefox extension": "Extensión para Firefox",
+    "Read the article ↗": "Leer el texto ↗",
+    "No projects here yet.": "Todavía no hay proyectos aquí.",
+    "The projects did not load.": "Los proyectos no se cargaron.",
+    "Try again": "Intentar de nuevo",
+    "Nothing matches “%s”.": "No hay resultados para “%s”.",
+    "Nothing matches “%s” in %s.": "No hay resultados para “%s” en %s.",
+    "%s project": "%s proyecto",
+    "%s projects": "%s proyectos",
+    "Writing": "Textos",
+    "On Medium ↗": "En Medium, en inglés ↗",
+    "Why Refresh Rate Does Matter (And Why Many People Think It Doesn’t)": "Por qué la frecuencia de actualización sí importa (y por qué muchos creen que no)",
+    "A practical explanation of Hz, motion clarity, and why some people do not notice the difference": "Una explicación práctica de los Hz, la nitidez en movimiento y por qué algunas personas no notan la diferencia",
+    "SPA, MPA, SSR, and SSG: Why Your Architecture Choice Costs More Than You Think": "SPA, MPA, SSR y SSG: por qué elegir la arquitectura cuesta más de lo que crees",
+    "How rendering strategies and application models affect SEO, performance, and long-term business costs": "Cómo las estrategias de renderizado y los modelos de aplicación afectan al SEO, al rendimiento y a los costes del negocio a largo plazo",
+    "The Energy Debate We Keep Avoiding": "El debate sobre la energía que seguimos evitando",
+    "Why clean energy labels hide trade-offs, and why nuclear still scares people": "Por qué la etiqueta de energía limpia esconde contrapartidas, y por qué la nuclear todavía asusta a la gente",
+    "Electric Cars Solve the Wrong Problem": "Los vehículos eléctricos resuelven el problema equivocado",
+    "How climate policy mistakes visible change for structural progress": "Cómo la política climática confunde el cambio visible con el progreso estructural",
+    "The Return of Gold and the Limits of Dollar Dominance": "El regreso del oro y los límites del dominio del dólar",
+    "How trust, policy decisions, and geopolitics are reshaping monetary security": "Cómo la confianza, las decisiones políticas y la geopolítica están cambiando la seguridad monetaria",
+    "People Don’t Change Their Minds When You Convince Them": "La gente no cambia de opinión cuando la convences",
+    "Why political debates, business decisions, and real change only happen when people build the conclusion themselves": "Por qué los debates políticos, las decisiones de negocio y los cambios reales solo ocurren cuando cada persona llega a la conclusión por sí misma",
+    "Understanding Scanning, Skimming, and Deep Reading in Different Contexts": "Entender el scanning, el skimming y la lectura profunda en distintos contextos",
+    "When each one works, and why using the wrong one makes reading harder": "Cuándo funciona cada uno, y por qué usar el equivocado dificulta la lectura",
+    "Source code": "Código fuente",
+    "Previous project": "Proyecto anterior",
+    "Next project": "Proyecto siguiente",
+    "Close": "Cerrar",
+    "Category": "Categoría",
+    "Last update": "Última actualización",
+    "Created": "Creación",
+    "Unknown": "Desconocida",
+    "None": "Ninguno",
+    "Preview of %s": "Imagen de %s",
+    "Find a project or run a command": "Buscar un proyecto o ejecutar un comando",
+    "Find a project, or type > for commands": "Busca un proyecto o escribe > para ver comandos",
+    "Results": "Resultados",
+    "Open on %s": "Abrir en %s",
+    "All projects": "Todos los proyectos",
+    "Clear the search and the filters": "Limpiar la búsqueda y los filtros",
+    "Random project": "Proyecto al azar",
+    "Open any project": "Abrir un proyecto cualquiera",
+    "Nothing found. Try a project name.": "No hay resultados. Prueba con el nombre de un proyecto.",
+    "Nothing found": "No hay resultados",
+    "%s result": "%s resultado",
+    "%s results": "%s resultados",
+    "Page not found | Luiz Bizzio": "Página no encontrada | Luiz Bizzio",
+    "Page not found": "Página no encontrada",
+    "There is nothing at this address.": "No hay nada en esta dirección.",
+    "See all projects": "Ver todos los proyectos"
+  },
+  "projects": {
+    "winsteady": {
+      "summary": "Ejecuta las herramientas de reparación de Windows de forma programada.",
+      "description": "Mantiene Windows sano, estable y fiable por su cuenta. Ejecuta SFC, DISM, CHKDSK, TRIM, análisis de Defender y puntos de restauración de forma programada."
+    },
+    "one-click-bios": {
+      "summary": "Reinicia en la BIOS o UEFI desde el menú Inicio.",
+      "description": "Reinicia Windows directamente en la BIOS/UEFI con un clic en el menú Inicio."
+    },
+    "windows-auto-hotspot": {
+      "summary": "Activa el punto de acceso Wi-Fi al conectar el cable de red.",
+      "description": "Un script de PowerShell que activa y desactiva automáticamente el punto de acceso Wi-Fi del PC según la conexión Ethernet. Ideal para portátiles: con el cable conectado, comparte internet sin ninguna acción manual."
+    },
+    "tailscale-control": {
+      "summary": "Opciones, atajos y cuentas en la bandeja de Windows.",
+      "description": "Una app en la bandeja de Windows para controlar Tailscale más rápido, con atajos de teclado, cambio de cuentas y diagnósticos."
+    },
+    "voicebuffer": {
+      "summary": "Ajusta el búfer de la voz entrante en Discord Desktop.",
+      "description": "Ajusta el jitter buffer de la voz entrante en Discord Desktop, con controles adaptativos y manuales. Un plugin experimental para Vencord y Equicord."
+    },
+    "taskbar-zones": {
+      "summary": "Separa las apps de la barra de tareas en zona izquierda y derecha.",
+      "description": "Organiza las apps de la barra de tareas de Windows 11 en zonas fijas a la izquierda y a la derecha. Arrastra iconos entre los lados y conservan su posición cuando las apps se abren o se cierran."
+    },
+    "task-manager-pause-button": {
+      "summary": "Añade un botón Pausar al Administrador de tareas.",
+      "description": "Añade un botón nativo de Pausar/Reanudar al Administrador de tareas de Windows 11, para pausar la actualización de la lista de procesos con un clic."
+    },
+    "archive-preview": {
+      "summary": "Explora y extrae archivos comprimidos en el Panel de vista previa.",
+      "description": "Previsualiza, explora, arrastra y extrae ZIP, RAR, 7z, TAR y otros archivos comprimidos directamente en el Panel de vista previa del Explorador de archivos de Windows."
+    },
+    "recycle-bin-file-preview": {
+      "summary": "Previsualiza archivos eliminados sin restaurarlos.",
+      "description": "Activa la vista previa nativa de archivos en la Papelera de reciclaje de Windows, sin tener que restaurarlos."
+    },
+    "uninstall-here": {
+      "summary": "Abre el desinstalador de las apps desde el menú Inicio.",
+      "description": "Abre el desinstalador de las apps de escritorio directamente desde el menú Inicio de Windows 11, sin pasar por Configuración ni por el Panel de control."
+    },
+    "windhawk-inspector": {
+      "summary": "Mira qué puede hacer un mod de Windhawk antes de instalarlo.",
+      "description": "Analiza el código fuente de mods de Windhawk en el navegador. Identifica funciones sensibles, revisa los hallazgos de seguridad y compara versiones sin ejecutar el código."
+    },
+    "windhawk-badges": {
+      "summary": "Insignias SVG dinámicas para mods de Windhawk.",
+      "description": "Crea insignias SVG dinámicas y personalizables para mods de Windhawk, con estadísticas actualizadas y Markdown listo para pegar en GitHub."
+    },
+    "worldshift": {
+      "summary": "Compara cómo vive la gente en 218 países y territorios.",
+      "description": "Una plataforma de datos abiertos para explorar, comparar y entender los países con mapas interactivos, clasificaciones, tendencias históricas e indicadores de la vida diaria en 218 países y territorios."
+    },
+    "mypixel": {
+      "summary": "Amplía y exporta pixel art sin que se vea borroso.",
+      "description": "MyPixel facilita la mejora de pixel art con ampliación, vectorización y procesamiento por lotes. Ideal para diseñadores, desarrolladores y artistas digitales."
+    },
+    "urlforge": {
+      "summary": "Comprime URL largas en enlaces que no dependen de un servidor.",
+      "description": "Un acortador de URL centrado en la privacidad, que comprime y restaura los enlaces en el propio navegador, sin depender de servicios externos ni bases de datos."
+    },
+    "refreshrate": {
+      "summary": "Mira cómo se comporta de verdad tu pantalla en movimiento.",
+      "description": "Una herramienta en tiempo real para medir la frecuencia de actualización y los FPS de tu pantalla. Muestra el rendimiento con animaciones de estelas y ayuda a ajustar el monitor para lograr la mayor fluidez."
+    },
+    "siteguard": {
+      "summary": "Dificulta un poco la copia casual de páginas web.",
+      "description": "Una utilidad en JavaScript que detecta cuándo se abren las herramientas de desarrollo en el navegador. Bloquea el clic derecho, el arrastre y ciertos atajos de teclado para dificultar la inspección o la alteración del contenido de la página."
+    },
+    "thesottile": {
+      "summary": "Un escaparate para una marca de gafas.",
+      "description": "Un escaparate digital de The Sottile, una marca de gafas, con su identidad visual, el diseño de sus productos y la experiencia de su tienda en línea."
+    },
+    "luizbizzio.com": {
+      "summary": "Este sitio web.",
+      "description": "Un índice visual de mis sitios web y proyectos de código abierto."
+    },
+    "scandeck": {
+      "summary": "Juegos pequeños guardados dentro de códigos QR y de barras.",
+      "description": "Escanea, crea y juega minijuegos guardados dentro de códigos QR y códigos de barras, sin enlaces externos."
+    },
+    "chronobot": {
+      "summary": "Una fábrica de robots en 3D: cada nuevo seguidor es una caja.",
+      "description": "Una fábrica de robots interactiva en Three.js, hecha para transmisiones en vivo y jugable en el navegador. Los seguidores se convierten en cajas, y los regalos hacen bailar a los robots."
+    },
+    "capybara": {
+      "summary": "Atrapa a la capibara antes de que se acabe el tiempo.",
+      "description": "Un juego de navegador pequeño y rápido: el objetivo es atrapar todas las capibaras posibles antes de que se acabe el tiempo."
+    },
+    "knight-adventures": {
+      "summary": "Juego de plataformas 2D de 2017 para móvil, aún jugable.",
+      "description": "Knight Adventures es un juego de plataformas 2D retro sobre un caballero misterioso en un viaje por bosques, ciudades, montañas e incluso el espacio. Con símbolos extraños y aliados improbables como guía, explorarás caminos ocultos, encuentros surrealistas y giros inesperados."
+    },
+    "bannerlordfg": {
+      "summary": "Generación de fotogramas para Mount & Blade II: Bannerlord.",
+      "description": "Generación de fotogramas y escalado FSR 3.1 para Mount & Blade II: Bannerlord, integrados en el menú de rendimiento del juego con OptiScaler e Intel XeFG."
+    },
+    "local-https": {
+      "summary": "HTTPS de confianza para Pi-hole, Technitium y más.",
+      "description": "HTTPS local automático para Pi-hole, Technitium DNS, Tailscale y homelabs. Autoridad de certificación raíz local, certificados de confianza, renovación automática e instalación."
+    },
+    "tailscale-mtu": {
+      "summary": "Mantiene tu MTU después de reiniciar o reconectar.",
+      "description": "Control persistente de la MTU de Tailscale, incluso después de reiniciar el equipo o la interfaz de red, en Windows y Linux."
+    },
+    "grafana-all-in-one": {
+      "summary": "Un solo panel para PC, Raspberry Pi, energía solar y enchufes.",
+      "description": "Un panel completo que reúne datos de Raspberry Pi, Windows, PiKVM, inversores Solis, enchufes inteligentes Tuya y más. Muestra en un solo lugar el rendimiento de los sistemas, el consumo de energía, el cambio de divisas y la generación solar."
+    },
+    "grafana-wallpaper": {
+      "summary": "Una guía para usar un panel como fondo de pantalla.",
+      "description": "Una guía detallada para configurar Grafana y mostrar sus paneles como fondo de escritorio. Tus datos se convierten en un fondo interactivo de monitorización en tiempo real, siempre visible."
+    },
+    "solis-inverter-exporter": {
+      "summary": "Métricas de inversor solar para Prometheus.",
+      "description": "Un exporter de Prometheus en Python que recoge y expone métricas de inversores Solis. Ayuda a seguir el rendimiento del inversor con datos de generación, eficiencia y otros parámetros."
+    },
+    "tuya-smart-plug-exporter": {
+      "summary": "Métricas de enchufes inteligentes para Prometheus.",
+      "description": "Un exporter de Prometheus para enchufes inteligentes Tuya, que consulta la red local con TinyTuya y detecta automáticamente los DPS y las escalas, con métricas de voltaje, corriente, potencia y relé."
+    },
+    "currency-exchange-exporter": {
+      "summary": "Tipos de cambio como métricas de Prometheus.",
+      "description": "Un exporter ligero de Prometheus en Python que consulta los tipos de cambio en intervalos fijos y expone como métricas los pares de divisas elegidos."
+    },
+    "power-alert": {
+      "summary": "Envía un correo cuando se va o vuelve la luz.",
+      "description": "Un script en Python que detecta cuándo se va y cuándo vuelve la luz observando los dispositivos de la casa. Envía alertas automáticas por correo cuando cambia la situación."
+    },
+    "miketch": {
+      "summary": "El Poké-reloj de Pokémon Platino como esfera de smart band.",
+      "description": "El Poké-reloj de Pokémon Platino como esfera para la Xiaomi Smart Band 9 Pro y 10 Pro. Las 25 apps, con un simulador en el navegador."
+    },
+    "dark-quest": {
+      "summary": "Escucha con las pantallas apagadas en Meta Quest 3.",
+      "description": "Apaga las pantallas del Meta Quest 3 mientras el audio sigue sonando. Toda la configuración se hace en el propio visor."
+    },
+    "silent-chipolo": {
+      "summary": "Una guía con fotos para quitar el altavoz del Chipolo LOOP.",
+      "description": "Una guía paso a paso con fotos para quitar el altavoz del Chipolo LOOP, con desmontaje, montaje y notas de seguridad."
+    },
+    "codepuff": {
+      "summary": "Una mascota de píxeles que reacciona a Claude Code y Codex.",
+      "description": "Una mascota de programación en pixel art, personalizable, para Claude Code y OpenAI Codex, con la actividad del agente en tiempo real, estadísticas de código y progreso guardado."
+    },
+    "github-repo-audit": {
+      "summary": "Encuentra lo que falta en todos tus repositorios.",
+      "description": "Audita todos tus repositorios de GitHub de una vez: descripción, temas, README, licencia, archivos de la comunidad, funciones, versiones, CodeQL, Dependabot, escaneo de secretos, protección de ramas y alertas abiertas, con enlaces para corregirlos."
+    },
+    "git-history-reset": {
+      "summary": "Convierte el historial de un repositorio en un único commit nuevo.",
+      "description": "Sustituye el historial de un repositorio Git por un único commit nuevo, con copia de seguridad, selección de repositorios de GitHub y línea de comandos para Windows y Linux."
+    },
+    "emojis": {
+      "summary": "Qué conjuntos de emojis puedes usar en tu producto.",
+      "description": "Una guía detallada sobre licencias de emojis, que ayuda a desarrolladores, diseñadores y organizaciones a entender los derechos de uso de los conjuntos más populares en proyectos personales o comerciales."
+    },
+    "lune-bot": {
+      "summary": "Un bot de WhatsApp que funcionó de 2019 a 2023.",
+      "description": "Un bot de WhatsApp en JavaScript, hecho con la biblioteca OpenWA. Incluye entretenimiento, herramientas de administración, noticias, juegos y utilidades."
+    },
+    "luizbizzio": {
+      "summary": "Mi perfil de GitHub.",
+      "description": "El repositorio de mi perfil de GitHub."
+    },
+    "covering-designs": {
+      "summary": "Coberturas con pocos bloques que cualquiera puede verificar.",
+      "description": "Cotas superiores mejoradas para diseños de cobertura (covering designs), con construcciones explícitas y verificación independiente."
+    },
+    "opencovering": {
+      "summary": "Un programa de búsqueda de diseños de cobertura.",
+      "description": "Busca diseños de cobertura C(v,k,t) con pocos bloques, mediante búsqueda local ponderada. C++ multihilo para Windows y Linux, con puntos de control y verificadores independientes."
+    },
+    "covering-papers": {
+      "summary": "Preprints sobre diseños de cobertura, con código en Lean 4.",
+      "description": "Artículos sobre diseños de cobertura y valores exactos de números de cobertura, con fuentes en LaTeX, demostraciones formales en Lean 4 y programas que comprueban los cálculos."
+    },
+    "strength-four-coverings-pg4q": {
+      "summary": "Eliminar un punto o una recta de PG(4,q), preprint en coautoría.",
+      "description": "Valores exactos de números de cobertura de fuerza cuatro a partir de PG(4,q), eliminando un punto o una recta. Artículo de Luiz Bizzio y James Sealtiel, con demostraciones formales en Lean 4."
+    }
+  }
+}

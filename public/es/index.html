@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luiz Bizzio</title>
+  <meta name="description" content="Proyectos de Luiz Bizzio: herramientas para Windows y mods de Windhawk, juegos de navegador, herramientas para homelab y preprints sobre diseños de cobertura.">
+  <link rel="canonical" href="https://luizbizzio.com/es/">
+  <link rel="alternate" hreflang="en" href="https://luizbizzio.com/">
+  <link rel="alternate" hreflang="pt" href="https://luizbizzio.com/pt/">
+  <link rel="alternate" hreflang="es" href="https://luizbizzio.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://luizbizzio.com/">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luiz Bizzio">
+  <meta property="og:description" content="Estos son algunos de los proyectos que hago en mi tiempo libre.">
+  <meta property="og:url" content="https://luizbizzio.com/es/">
+  <meta property="og:image" content="https://luizbizzio.com/social-preview-es.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/languages/es.json" as="fetch" crossorigin>
+  <link rel="preload" href="/projects.json" as="fetch" crossorigin>
+  <link rel="preload" href="/project-metadata.json" as="fetch" crossorigin>
+  <link rel="preload" href="/previews/social/index.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=e2455737">
+  <script defer src="/assets/app.js?v=e679edc1"></script>
+  <script defer src="/assets/explorer.js?v=dd390506"></script>
+  <noscript><style>.releases, .catalog, .wall-toggle, #copyEmailButton { display: none !important; } .hero { height: auto; min-height: 0; padding: 48px var(--gutter) 24px; } .hero-copy { position: relative; inset: 0; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#directory">Ir a los proyectos</a>
+
+  <header class="hero">
+    <div id="wall" class="wall" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <div class="hero-name">
+        <h1>Luiz Bizzio</h1>
+        <nav class="languages" aria-label="Idioma">
+          <a href="/" hreflang="en" lang="en" aria-label="EN, English">EN</a>
+          <a href="/pt/" hreflang="pt" lang="pt-BR" aria-label="PT, Português">PT</a>
+          <a aria-current="page" href="/es/" hreflang="es" lang="es" aria-label="ES, Español">ES</a>
+        </nav>
+        <button id="wallToggle" class="wall-toggle" type="button" aria-label="Pausar las imágenes en movimiento">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="play" d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="hero-row">
+        <p>Estos son algunos de los proyectos que hago en mi tiempo libre.</p>
+        <nav class="profile-links" aria-label="Perfiles y contacto">
+          <a href="https://github.com/luizbizzio" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://medium.com/@luizbizzio" target="_blank" rel="noopener noreferrer">Medium</a>
+          <a class="linkedin-link" href="https://www.linkedin.com/in/luizbizzio/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <button id="copyEmailButton" type="button">Copiar correo</button>
+          <span id="emailCopyStatus" class="sr-only" role="status" aria-live="polite"></span>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="directory" tabindex="-1">
+    <noscript><p class="no-script">Esta página necesita JavaScript para mostrar los proyectos. Todos están en <a href="https://github.com/luizbizzio">GitHub</a>.</p></noscript>
+    <section id="recentReleases" class="releases" aria-labelledby="releasesHeading">
+      <h2 id="releasesHeading">Últimos lanzamientos</h2>
+      <ul id="releasesList"></ul>
+      <div class="releases-move">
+        <button type="button" id="newerReleases" aria-label="Lanzamientos más nuevos" aria-controls="releasesList" aria-disabled="true">←</button>
+        <button type="button" id="olderReleases" aria-label="Lanzamientos más antiguos" aria-controls="releasesList">→</button>
+      </div>
+    </section>
+
+    <div class="catalog">
+      <div class="toolbar" role="search">
+        <div class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <label for="searchInput" class="sr-only">Buscar proyectos</label>
+          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Buscar" aria-controls="projectsList">
+          <button type="button" id="commandButton" class="key-hint" aria-label="Ctrl K, abrir la búsqueda rápida" title="Búsqueda rápida">Ctrl K</button>
+        </div>
+        <div id="filters" class="filters" role="group" aria-label="Filtrar proyectos"></div>
+        <label class="sort"><span class="sr-only">Orden</span>
+          <select id="sortSelect"><option value="latest">Más recientes</option><option value="name">De la A a la Z</option></select>
+        </label>
+      </div>
+
+      <section aria-labelledby="projectsHeading">
+        <h2 id="projectsHeading" class="sr-only">Proyectos</h2>
+        <p id="resultCount" class="sr-only" role="status" aria-live="polite"></p>
+        <div id="projectsList" class="grid"></div>
+        <div id="emptyState" class="empty" hidden>
+          <p id="emptyMessage"></p>
+          <button type="button" id="clearButton">Mostrar todos los proyectos</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="writing" aria-labelledby="writingHeading">
+      <div>
+        <h2 id="writingHeading">Textos</h2>
+        <a class="writing-all" href="https://medium.com/@luizbizzio" target="_blank" rel="noopener noreferrer">En Medium, en inglés ↗</a>
+      </div>
+      <ul id="writingList">
+        <li><a href="https://medium.com/@luizbizzio/why-refresh-rate-does-matter-and-why-many-people-think-it-doesnt-b271481a1231" target="_blank" rel="noopener noreferrer"><strong>Por qué la frecuencia de actualización sí importa (y por qué muchos creen que no)</strong><span>Una explicación práctica de los Hz, la nitidez en movimiento y por qué algunas personas no notan la diferencia</span></a></li>
+        <li><a href="https://medium.com/@luizbizzio/spa-mpa-ssr-and-ssg-why-your-architecture-choice-costs-more-than-you-think-49049c6135ee" target="_blank" rel="noopener noreferrer"><strong>SPA, MPA, SSR y SSG: por qué elegir la arquitectura cuesta más de lo que crees</strong><span>Cómo las estrategias de renderizado y los modelos de aplicación afectan al SEO, al rendimiento y a los costes del negocio a largo plazo</span></a></li>
+        <li><a href="https://medium.com/@luizbizzio/the-energy-debate-we-keep-avoiding-800680fb8c04" target="_blank" rel="noopener noreferrer"><strong>El debate sobre la energía que seguimos evitando</strong><span>Por qué la etiqueta de energía limpia esconde contrapartidas, y por qué la nuclear todavía asusta a la gente</span></a></li>
+        <li><a href="https://medium.com/@luizbizzio/electric-cars-solve-the-wrong-problem-101ca085f1cd" target="_blank" rel="noopener noreferrer"><strong>Los vehículos eléctricos resuelven el problema equivocado</strong><span>Cómo la política climática confunde el cambio visible con el progreso estructural</span></a></li>
+        <li><a href="https://medium.com/@luizbizzio/the-return-of-gold-and-the-limits-of-dollar-dominance-b17440746bb1" target="_blank" rel="noopener noreferrer"><strong>El regreso del oro y los límites del dominio del dólar</strong><span>Cómo la confianza, las decisiones políticas y la geopolítica están cambiando la seguridad monetaria</span></a></li>
+        <li><a href="https://medium.com/@luizbizzio/people-dont-change-their-minds-when-you-convince-them-7435791027d3" target="_blank" rel="noopener noreferrer"><strong>La gente no cambia de opinión cuando la convences</strong><span>Por qué los debates políticos, las decisiones de negocio y los cambios reales solo ocurren cuando cada persona llega a la conclusión por sí misma</span></a></li>
+        <li><a href="https://medium.com/@luizbizzio/understanding-scanning-skimming-and-deep-reading-in-different-contexts-cdba99ffcb73" target="_blank" rel="noopener noreferrer"><strong>Entender el scanning, el skimming y la lectura profunda en distintos contextos</strong><span>Cuándo funciona cada uno, y por qué usar el equivocado dificulta la lectura</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2027</span> Luiz Bizzio</span>
+    <a href="https://github.com/luizbizzio/luizbizzio.com" target="_blank" rel="noopener noreferrer">Código fuente</a>
+    <svg class="barcode" viewBox="0 0 213 26" aria-hidden="true" focusable="false"><path d="M0 0h4v26h-4zM6 0h2v26h-2zM12 0h5v26h-5zM21 0h2v26h-2zM25 0h3v26h-3zM32 0h6v26h-6zM42 0h5v26h-5zM49 0h6v26h-6zM57 0h4v26h-4zM63 0h1v26h-1zM66 0h8v26h-8zM76 0h5v26h-5zM83 0h2v26h-2zM87 0h4v26h-4zM98 0h2v26h-2zM104 0h2v26h-2zM110 0h3v26h-3zM116 0h1v26h-1zM121 0h4v26h-4zM127 0h1v26h-1zM133 0h3v26h-3zM144 0h1v26h-1zM148 0h3v26h-3zM159 0h1v26h-1zM165 0h1v26h-1zM168 0h2v26h-2zM174 0h7v26h-7zM185 0h2v26h-2zM189 0h4v26h-4zM199 0h5v26h-5zM206 0h2v26h-2zM210 0h3v26h-3z"/></svg>
+  </footer>
+
+  <dialog id="previewDialog" class="detail" aria-labelledby="previewTitle">
+    <div id="previewArea" class="detail-image"></div>
+    <div class="detail-bar">
+      <button type="button" id="previousProject" aria-label="Proyecto anterior">←</button>
+      <button type="button" id="nextProject" aria-label="Proyecto siguiente">→</button>
+      <button type="button" id="closePreview" aria-label="Cerrar">×</button>
+    </div>
+    <div class="detail-body">
+      <div>
+        <h2 id="previewTitle" tabindex="-1" aria-live="polite"></h2>
+        <p id="previewDescription"></p>
+        <div id="detailLinks" class="detail-links"></div>
+      </div>
+      <dl>
+        <div><dt>Categoría</dt><dd id="detailCategory"></dd></div>
+        <div><dt>Último lanzamiento</dt><dd id="detailRelease"></dd></div>
+        <div><dt>Última actualización</dt><dd id="detailUpdated"></dd></div>
+        <div><dt>Creación</dt><dd id="detailCreated"></dd></div>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog id="commandDialog" class="palette" aria-label="Búsqueda rápida">
+    <input id="commandInput" role="combobox" aria-label="Buscar un proyecto o ejecutar un comando" aria-expanded="true"
+      aria-autocomplete="list" aria-controls="commandResults" autocomplete="off" spellcheck="false"
+      placeholder="Busca un proyecto o escribe > para ver comandos">
+    <p id="commandCount" class="sr-only" role="status"></p>
+    <div id="commandResults" role="listbox" aria-label="Resultados"></div>
+  </dialog>
+</body>
+</html>

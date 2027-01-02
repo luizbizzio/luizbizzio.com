@@ -1,0 +1,292 @@
+{
+  "featured": ["worldshift", "miketch", "local-https", "urlforge", "winsteady"],
+  "projects": {
+    "winsteady": {
+      "title": "WinSteady",
+      "category": "Windows",
+      "summary": "Runs the repair tools Windows already has, on a schedule."
+    },
+    "one-click-bios": {
+      "title": "One Click BIOS",
+      "category": "Windows",
+      "summary": "Restart into BIOS or UEFI from the Start menu."
+    },
+    "windows-auto-hotspot": {
+      "title": "Windows Auto Hotspot",
+      "category": "Windows",
+      "summary": "Turns the Wi-Fi hotspot on when Ethernet is connected."
+    },
+    "tailscale-control": {
+      "title": "Tailscale Control",
+      "category": "Windows",
+      "also": "Homelab",
+      "summary": "Toggles, hotkeys and accounts from the Windows tray."
+    },
+    "voicebuffer": {
+      "title": "VoiceBuffer",
+      "category": "Windows",
+      "summary": "Adjusts the incoming voice buffer in Discord Desktop."
+    },
+    "taskbar-zones": {
+      "title": "Taskbar Zones",
+      "category": "Windhawk",
+      "also": "Windows",
+      "summary": "Keeps apps in a left and a right zone on the taskbar.",
+      "get": {
+        "Windhawk": "https://windhawk.net/mods/taskbar-zones"
+      }
+    },
+    "task-manager-pause-button": {
+      "title": "Task Manager Pause Button",
+      "category": "Windhawk",
+      "also": "Windows",
+      "summary": "Adds a Pause button to Windows Task Manager.",
+      "get": {
+        "Windhawk": "https://windhawk.net/mods/task-manager-pause-button"
+      }
+    },
+    "archive-preview": {
+      "title": "Archive Preview",
+      "category": "Windhawk",
+      "also": "Windows",
+      "summary": "Browse and extract archives in the Preview Pane.",
+      "get": {
+        "Windhawk": "https://windhawk.net/mods/archive-preview"
+      }
+    },
+    "recycle-bin-file-preview": {
+      "title": "Recycle Bin File Preview",
+      "category": "Windhawk",
+      "also": "Windows",
+      "summary": "Preview deleted files without restoring them.",
+      "get": {
+        "Windhawk": "https://windhawk.net/mods/recycle-bin-file-preview"
+      }
+    },
+    "uninstall-here": {
+      "title": "Uninstall Here",
+      "category": "Windhawk",
+      "also": "Windows",
+      "summary": "Opens app uninstallers from the Start menu.",
+      "get": {
+        "Windhawk": "https://windhawk.net/mods/uninstall-here"
+      }
+    },
+    "windhawk-inspector": {
+      "title": "Windhawk Inspector",
+      "category": "Windhawk",
+      "summary": "Read what a Windhawk mod can do before installing it.",
+      "site": "https://windhawk-inspector.luizbizzio.com/"
+    },
+    "windhawk-badges": {
+      "title": "Windhawk Badges",
+      "category": "Windhawk",
+      "also": "Developer",
+      "summary": "Live SVG badges for Windhawk mods.",
+      "site": "https://windhawk-badges.luizbizzio.com/"
+    },
+    "worldshift": {
+      "title": "WorldShift",
+      "category": "Web",
+      "summary": "Compare how people live across 218 countries and territories.",
+      "site": "https://worldshift.org/"
+    },
+    "mypixel": {
+      "title": "MyPixel",
+      "category": "Web",
+      "summary": "Scale and export pixel art with no blur.",
+      "site": "https://mypixel.luizbizzio.com/"
+    },
+    "urlforge": {
+      "title": "URLForge",
+      "category": "Web",
+      "summary": "Compress long URLs into self-contained links.",
+      "site": "https://uf.do/",
+      "get": {
+        "Chrome extension": "https://chromewebstore.google.com/detail/urlforge/ngjghcoldjcaakiiplbeihchaejcahhl",
+        "Firefox extension": "https://addons.mozilla.org/firefox/addon/urlforge/"
+      }
+    },
+    "refreshrate": {
+      "title": "Refresh Rate Test",
+      "category": "Web",
+      "summary": "See how your screen really behaves in motion.",
+      "site": "https://refreshrate.luizbizzio.com/",
+      "links": {
+        "Read the article ↗": "https://medium.com/@luizbizzio/why-refresh-rate-does-matter-and-why-many-people-think-it-doesnt-b271481a1231"
+      }
+    },
+    "siteguard": {
+      "title": "SiteGuard",
+      "category": "Web",
+      "also": "Developer",
+      "summary": "Makes casual copying of a web page less convenient.",
+      "site": "https://siteguard.luizbizzio.com/"
+    },
+    "thesottile": {
+      "title": "The Sottile",
+      "category": "Web",
+      "summary": "A showcase for an eyewear brand.",
+      "site": "https://thesottile.com/en/"
+    },
+    "luizbizzio.com": {
+      "title": "luizbizzio.com",
+      "category": "Web",
+      "summary": "This website."
+    },
+    "scandeck": {
+      "title": "ScanDeck",
+      "category": "Games",
+      "summary": "Small games stored inside QR codes and barcodes.",
+      "site": "https://scandeck.luizbizzio.com/"
+    },
+    "chronobot": {
+      "title": "ChronoBot",
+      "category": "Games",
+      "also": "Web",
+      "summary": "A 3D robot factory where every new follower becomes a box.",
+      "site": "https://chronobot.luizbizzio.com/"
+    },
+    "capybara": {
+      "title": "Capybara Click",
+      "category": "Games",
+      "summary": "Catch the capybara before the time runs out.",
+      "site": "https://capybara.luizbizzio.com/"
+    },
+    "knight-adventures": {
+      "title": "Knight Adventures",
+      "category": "Games",
+      "summary": "A 2D mobile platformer from 2017, kept playable."
+    },
+    "bannerlordfg": {
+      "title": "BannerlordFG",
+      "category": "Games",
+      "summary": "Frame generation for Mount & Blade II: Bannerlord.",
+      "get": {
+        "Nexus Mods": "https://www.nexusmods.com/mountandblade2bannerlord/mods/13629"
+      }
+    },
+    "local-https": {
+      "title": "Local HTTPS",
+      "category": "Homelab",
+      "summary": "Trusted HTTPS for Pi-hole, Technitium and more."
+    },
+    "tailscale-mtu": {
+      "title": "Tailscale MTU",
+      "category": "Homelab",
+      "summary": "Keeps your MTU after reboots and reconnects."
+    },
+    "grafana-all-in-one": {
+      "title": "Grafana All in One",
+      "category": "Homelab",
+      "summary": "One dashboard for PCs, Raspberry Pi, solar and plugs.",
+      "get": {
+        "Grafana": "https://grafana.com/grafana/dashboards/21674"
+      }
+    },
+    "grafana-wallpaper": {
+      "title": "Grafana Wallpaper",
+      "category": "Homelab",
+      "summary": "A guide to using a dashboard as your wallpaper."
+    },
+    "solis-inverter-exporter": {
+      "title": "Solis Inverter Exporter",
+      "category": "Homelab",
+      "summary": "Solar inverter metrics for Prometheus."
+    },
+    "tuya-smart-plug-exporter": {
+      "title": "Tuya Smart Plug Exporter",
+      "category": "Homelab",
+      "summary": "Smart plug metrics for Prometheus."
+    },
+    "currency-exchange-exporter": {
+      "title": "Currency Exchange Exporter",
+      "category": "Homelab",
+      "summary": "Exchange rates as Prometheus metrics."
+    },
+    "power-alert": {
+      "title": "Power Alert",
+      "category": "Homelab",
+      "summary": "Sends an email when the power goes out or comes back."
+    },
+    "miketch": {
+      "title": "Miketch",
+      "category": "Devices",
+      "summary": "The Pokétch from Pokémon Platinum as a smart band watch face.",
+      "site": "https://miketch.luizbizzio.com/"
+    },
+    "dark-quest": {
+      "title": "DarkQuest",
+      "category": "Devices",
+      "summary": "Listen with the displays off on Meta Quest 3."
+    },
+    "silent-chipolo": {
+      "title": "Silent Chipolo",
+      "category": "Devices",
+      "summary": "A photo guide to removing the Chipolo LOOP speaker."
+    },
+    "codepuff": {
+      "title": "CodePuff",
+      "category": "Developer",
+      "summary": "A pixel pet that reacts to Claude Code and Codex."
+    },
+    "github-repo-audit": {
+      "title": "GitHub Repo Audit",
+      "category": "Developer",
+      "summary": "Finds what is missing across all your repositories."
+    },
+    "git-history-reset": {
+      "title": "Git History Reset",
+      "category": "Developer",
+      "summary": "Turns a repository history into one fresh commit."
+    },
+    "emojis": {
+      "title": "Emoji Licensing Guide",
+      "category": "Developer",
+      "summary": "Which emoji sets you can use in your own product."
+    },
+    "lune-bot": {
+      "title": "Lune Bot",
+      "category": "Web",
+      "summary": "A WhatsApp bot that ran from 2019 to 2023."
+    },
+    "luizbizzio": {
+      "title": "Luiz Bizzio",
+      "category": "Web",
+      "summary": "My GitHub profile."
+    },
+    "covering-designs": {
+      "title": "Covering Designs",
+      "category": "Mathematics",
+      "summary": "Coverings with few blocks that anyone can check.",
+      "links": {
+        "Zenodo": "https://doi.org/10.5281/zenodo.25555549"
+      }
+    },
+    "opencovering": {
+      "title": "OpenCovering",
+      "category": "Mathematics",
+      "summary": "A search program for covering designs.",
+      "links": {
+        "Zenodo": "https://doi.org/10.5281/zenodo.25773349"
+      }
+    },
+    "covering-papers": {
+      "title": "Covering Papers",
+      "category": "Mathematics",
+      "summary": "Preprints on covering designs, with Lean 4 code.",
+      "links": {
+        "Zenodo": "https://doi.org/10.5281/zenodo.25700343",
+        "Hexagon": "https://hexagonmath.org/2612.11971"
+      }
+    },
+    "strength-four-coverings-pg4q": {
+      "title": "Strength-Four Coverings",
+      "category": "Mathematics",
+      "summary": "Point and line deletion in PG(4,q), a joint preprint.",
+      "links": {
+        "Hexagon": "https://hexagonmath.org/2612.12181"
+      }
+    }
+  }
+}

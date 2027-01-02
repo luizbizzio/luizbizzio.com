@@ -1,109 +1,58 @@
-// Repeatable visual + accessibility audit for the public static portfolio.
-// Runs in GitHub Actions with Playwright and axe-core, writes a report and screenshots.
-import {spawn} from 'node:child_process';
-import {setTimeout as delay} from 'node:timers/promises';
+// Accessibility and layout audit at five sizes. Saves a report and screenshots in audit-output/.
 import fs from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 import axe from 'axe-core';
+import {serve} from './static-server.mjs';
 
-const origin = 'http://127.0.0.1:8124';
-const output = new URL('../audit-output/',import.meta.url);
-await fs.mkdir(output,{recursive:true});
-const server = spawn('python3', ['-m','http.server','8124','--bind','127.0.0.1',
-  '--directory','public'], {cwd:process.cwd(),stdio:'ignore'});
-let browser;
+const output = new URL('../audit-output/', import.meta.url);
+await fs.mkdir(output, {recursive: true});
+const server = await serve(8124);
+const browser = await chromium.launch({args: ['--no-sandbox'], channel: process.env.TEST_BROWSER || undefined});
+const sizes = [['wide', 2200, 1200], ['desktop', 1440, 900], ['tablet', 820, 1100], ['mobile', 390, 844], ['small-mobile', 320, 640]];
+const scenes = ['home', 'spanish', 'details', 'commands'];
 const results = [];
+
+async function audit([name, width, height]) {
+  const page = await browser.newPage({viewport: {width, height}, colorScheme: 'dark', reducedMotion: 'reduce'});
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  for (const scene of scenes) {
+    await page.goto('http://127.0.0.1:8124/' + ({spanish: 'es/', details: '#scandeck'}[scene] || ''));
+    if (scene === 'details') await page.reload();
+    await page.waitForFunction(() => document.querySelector('.card'));
+    if (scene === 'commands') await page.keyboard.press('Control+k');
+    await page.waitForLoadState('networkidle');
+    await page.screenshot({path: fileURLToPath(new URL(name + '-' + scene + '.png', output))});
+    await page.addScriptTag({content: axe.source});
+    const {overflow, small, violations} = await page.evaluate(async () => {
+      const found = await window.axe.run(document, {runOnly: {type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']}});
+      const open = document.querySelector('dialog[open]');
+      return {
+        overflow: Math.max(document.documentElement.scrollWidth - innerWidth, open ? open.scrollWidth - open.clientWidth : 0),
+        small: [...(open || document).querySelectorAll('button, .visit, .profile-links a, .release-link, .detail-links a')]
+          .filter(item => item.getClientRects().length).filter(item => {
+            const box = item.getBoundingClientRect();
+            return box.width < 24 || box.height < 24;
+          }).map(item => item.textContent.trim()),
+        violations: found.violations.map(({id, impact, help, nodes}) =>
+          ({id, impact, help, count: nodes.length, examples: nodes.slice(0, 3).map(node => node.target.join(' '))}))
+      };
+    });
+    results.push({name, scene, overflow, small, violations, errors: [...errors]});
+    console.log('[AUDIT]', name, scene, 'overflow=' + Math.max(0, overflow), 'small=' + small.length,
+      'issues=' + (violations.map(item => item.id + '(' + item.count + ')').join(',') || 'none'));
+  }
+  await page.close();
+}
 try {
-  let ready=false;
-  for(let i=0;i<50;i++) {
-    try {const r=await fetch(origin+'/sites.json');if(r.ok){ready=true;break;}}
-    catch {}
-    await delay(150);
-  }
-  if(!ready)throw Error('Audit server not available');
-  browser=await chromium.launch({headless:true,args:['--no-sandbox']});
-  const sizes=[
-    {name:'desktop',width:1440,height:900},
-    {name:'tablet',width:768,height:1024},
-    {name:'mobile',width:390,height:844},
-    {name:'small-mobile',width:320,height:700}
-  ];
-  for(const size of sizes) {
-    const page=await browser.newPage({viewport:{width:size.width,height:size.height},
-      colorScheme:'dark',deviceScaleFactor:1});
-    const errors=[];
-    page.on('pageerror',e=>errors.push(e.message));
-    await page.route('https://api.github.com/**',r=>r.abort());
-    await page.route('https://raw.githubusercontent.com/**',r=>r.abort());
-    await page.route('https://cdn.jsdelivr.net/**',r=>r.abort());
-    await page.goto(origin+'/',{waitUntil:'domcontentloaded'});
-    await page.waitForFunction(()=>window.HubDirectory?.sites()?.length===8 &&
-      window.HubDirectory?.projects()?.length===32);
-    await page.addScriptTag({content:axe.source});
-    for (const tab of ['projects', 'sites']) {
-      await page.locator(tab === 'sites' ? '#sitesTab' : '#projectsTab').click();
-      await page.locator('#projectsList .repository-entry').first().waitFor({state:'visible'});
-      await page.locator('#recentReleases').waitFor({state:'visible'});
-      await page.waitForFunction(() => {
-        const image = document.querySelector('.repository-preview img');
-        return image?.complete && image.naturalWidth > 0;
-      });
-      await page.evaluate(() => window.scrollTo({top:0,behavior:'instant'}));
-      const screenshotPath = fileURLToPath(new URL(size.name + '-' + tab + '-list.png',output));
-      await page.screenshot({path:screenshotPath,animations:'disabled',timeout:15000,fullPage:false});
-      const metrics=await page.evaluate(()=>{
-        const nodes=[...document.querySelectorAll(
-          '.repository-entry')].filter(el=>el.getClientRects().length);
-        const clipped=nodes.filter(el=>{
-          const last=el.querySelector('.repository-sources');
-          if(!last)return false;
-          return last.getBoundingClientRect().bottom > el.getBoundingClientRect().bottom + 2;
-        }).length;
-        const smallControls=[...document.querySelectorAll('a.source-link')]
-          .filter(el=>el.getClientRects().length).filter(el=>{
-            const box=el.getBoundingClientRect();return box.width<24||box.height<24;
-          }).length;
-        return {
-          scrollWidth:document.documentElement.scrollWidth,
-          viewportWidth:innerWidth,
-          scrollHeight:document.documentElement.scrollHeight,
-          clippedCardFooters:clipped,
-          undersizedForgeLinks:smallControls,
-          cardCount:nodes.length
-        };
-      });
-      const accessibility=await page.evaluate(async()=> {
-        const audit=await window.axe.run(document,{
-          runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}
-        });
-        return audit.violations.map(v=>({
-          id:v.id,impact:v.impact,help:v.help,affected:v.nodes.length,
-          examples:v.nodes.slice(0,3).map(n=>n.target.join(' '))
-        }));
-      });
-      const record={...size,scenario:tab,metrics,
-        accessibility,errors:[...errors]};
-      results.push(record);
-      const severe=accessibility.filter(v=>v.impact==='critical'||v.impact==='serious');
-      console.log('[AUDIT]',size.name,record.scenario,
-        'overflow='+Math.max(0,metrics.scrollWidth-metrics.viewportWidth),
-        'clipped='+metrics.clippedCardFooters,
-        'smallLinks='+metrics.undersizedForgeLinks,
-        'severe='+severe.map(v=>v.id+'('+v.affected+')').join(','));
-    }
-    await page.close();
-  }
+  await Promise.all(sizes.map(audit));
 } finally {
-  await fs.writeFile(new URL('report.json',output),
-    JSON.stringify({generatedAt:new Date().toISOString(),results},null,2)+'\n');
-  await browser?.close();
-  server.kill('SIGTERM');
+  await fs.writeFile(new URL('report.json', output), JSON.stringify(results, null, 2) + '\n');
+  await browser.close();
+  server.close();
 }
-const failures=results.filter(r=>r.metrics.scrollWidth>r.metrics.viewportWidth+2 ||
-  r.metrics.clippedCardFooters>0 || r.metrics.undersizedForgeLinks>0 || r.errors.length ||
-  r.accessibility.some(v=>v.impact==='critical'||v.impact==='serious'));
-if(failures.length) {
-  throw new Error('[AUDIT-FAIL] '+failures.map(r=>r.name+':'+r.scenario+
-    (r.metrics.clippedCardFooters?' (clipped '+r.metrics.clippedCardFooters+')':'')).join(', '));
-}
+const failed = results.filter(item => item.overflow > 0 || item.small.length || item.errors.length ||
+  item.violations.some(({impact}) => impact === 'critical' || impact === 'serious'));
+if (failed.length) throw new Error('Audit failed: ' + failed.map(item => item.name + ' ' + item.scene).join(', '));
+console.log('PASS: no overflow, no small targets and no serious accessibility problem');

@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
     paths:
+      - public/projects.json
       - scripts/sync-project-metadata.mjs
       - .github/workflows/sync-project-metadata.yml
 
